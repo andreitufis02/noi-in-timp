@@ -1,0 +1,21 @@
+NOI, ÎN TIMP. · Crăciun 2026
+
+SITE — folderul site/ (două fișiere, urcă-le pe amândouă)
+  index.html  = meniul serii, Binario 49 (prima pagină, la care duce QR-ul de pe cartolină)
+  joc.html    = jocul Noi, în timp., cu cabina foto
+
+  Pune ambele fișiere în rădăcina depozitului GitHub „noi-in-timp”, unul lângă altul,
+  apoi pornește GitHub Pages (Settings › Pages › Deploy from a branch › main, / root).
+  Adresa: https://andreitufis02.github.io/noi-in-timp/
+
+  Seara începe cu meniul. La capătul călătoriei, la oprirea „Legătură”,
+  butonul „Urcă în tren” duce în joc. Din joc, „Meniul serii” te întoarce la meniu.
+  Butonul „La joc →” din colțul de sus al meniului sare direct la joc.
+
+CABINA FOTO — print
+  JPG de 1200 × 1800 px la 300 dpi = 10 × 15 cm. La centrul foto: 10 × 15,
+  „fără margini” și „fără decupare”. Benzile ies câte două pe foaie: tai pe mijloc.
+
+CARTOLINA — folderul cartolina/
+  O singură poză: 15 × 20 cm (fața și versoul alăturate).
+  Sau separat: două poze de 10 × 15. Sau A5 față-verso, la tipografie (PDF).
